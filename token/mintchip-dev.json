@@ -1,0 +1,12 @@
+{
+  "name": "Mintchip",
+  "symbol": "MINTCHIP",
+  "description": "Mintchip dev-chain test coin. This is a rehearsal on Mintchip's private development chain, not a launch: it has no value and does not exist on Solana mainnet.",
+  "image": "https://raw.githubusercontent.com/MintchipDotFun/brand/main/token/mintchip.png",
+  "external_url": "https://mintchip.fun",
+  "attributes": [],
+  "properties": {
+    "files": [{ "uri": "https://raw.githubusercontent.com/MintchipDotFun/brand/main/token/mintchip.png", "type": "image/png" }],
+    "category": "image"
+  }
+}
